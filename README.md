@@ -70,6 +70,6 @@ and native chart, for anyone who wants to check the numbers themselves.
 > $49,337 this week, now running 29.6% above its own 4-week baseline and
 > reclaiming its position as the top-performing region..."*
 
-Full report: `outputs/NovaWell_Weekly_Executive_Report.docx`
+Full report: `output/NovaWell_Weekly_Executive_Report.docx`
 
 ---
